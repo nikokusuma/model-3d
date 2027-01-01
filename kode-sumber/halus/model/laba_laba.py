@@ -6,7 +6,7 @@ Klip: Diam (bernapas, kaki bergetar halus), Jalan (gaya tetrapod: empat kaki mel
 python3 laba_laba.py <folder_keluaran>"""
 import sys, os
 HERE = os.path.dirname(os.path.abspath(__file__))
-for _p in (os.path.join(HERE, '..'), '/home/claude/thb/3Dmodel/kode-sumber/halus'):
+for _p in (os.path.join(HERE, '..'), '/home/claude/model-3d/kode-sumber/halus'):
     if _p not in sys.path: sys.path.insert(0, _p)
 import numpy as np
 from halus import *

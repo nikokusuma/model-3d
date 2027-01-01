@@ -6,7 +6,7 @@ Klip: Diam (papan bergoyang tipis), Berayun (naik-turun bergantian, ujung bertum
 satu kali lalu goyangan mereda dan berhenti datar).
 python3 jungkat_jungkit.py <folder_keluaran>"""
 import sys, os
-sys.path.insert(0, '/home/claude/thb/3Dmodel/kode-sumber/halus')
+sys.path.insert(0, '/home/claude/model-3d/kode-sumber/halus')
 import numpy as np
 from halus import *
 

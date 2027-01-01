@@ -6,7 +6,7 @@ Mengembik (kepala naik, mulut terbuka, "mbeee").
 python3 kambing.py <folder_keluaran>"""
 import sys, os
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..'))
-sys.path.insert(0, '/home/claude/thb/3Dmodel/kode-sumber/halus')
+sys.path.insert(0, '/home/claude/model-3d/kode-sumber/halus')
 import numpy as np
 from halus import *
 from hewan_halus import *

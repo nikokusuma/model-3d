@@ -1,5 +1,5 @@
 """render.py - foto cek model GLB dengan three.js di Chrome headless, digabung jadi satu JPG.
-Pakai:  python3 render.py hasil.jpg '[{"file":"/thb/3Dmodel/models/hewan/x.glb","clip":"Diam","t":0.5,
+Pakai:  python3 render.py hasil.jpg '[{"file":"/model-3d/models/hewan/x.glb","clip":"Diam","t":0.5,
                                        "cam":[2,1.5,3],"tgt":[0,1,0],"title":"..."}]' [kolom]
 "file" = alamat relatif terhadap ROOT (default /home/claude, ganti dengan env RENDER_ROOT).
 Butuh: npm install three (di folder ini), pip install playwright pillow, Chrome di /usr/bin/google-chrome.

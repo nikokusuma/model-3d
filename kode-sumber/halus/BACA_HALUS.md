@@ -30,7 +30,7 @@ pip install trimesh numpy scipy scikit-image fast-simplification playwright pill
 npm install three gltf-validator            # di folder ini (node_modules tidak di-commit)
 python3 dokter.py ../../models/profesi      # menulis dokter.glb
 node v.js ../../models/profesi/dokter.glb   # harus: errors 0
-RENDER_ROOT=/home/claude python3 render.py cek.jpg '[{"file":"/thb/3Dmodel/models/profesi/dokter.glb","clip":"Jalan","t":0.3,"cam":[2,1.3,2],"tgt":[0,.95,0]}]'
+RENDER_ROOT=/home/claude python3 render.py cek.jpg '[{"file":"/model-3d/models/profesi/dokter.glb","clip":"Jalan","t":0.3,"cam":[2,1.3,2],"tgt":[0,.95,0]}]'
 python3 cek_gerak.py ../../models/profesi/dokter.glb
 ```
 

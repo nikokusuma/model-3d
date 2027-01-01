@@ -1,6 +1,6 @@
 """banding.py id... - bandingkan model baru (keluar/) dengan versi di repo: klip, lama klip, tulang, bahan, ukuran."""
 import sys, json, struct, numpy as np
-R = '/home/claude/thb/3Dmodel/'; D = {m['id']: m for m in json.load(open(R + 'models.json'))['model']}
+R = '/home/claude/model-3d/'; D = {m['id']: m for m in json.load(open(R + 'models.json'))['model']}
 def baca(p):
     b = open(p, 'rb').read()
     if b[:4] != b'glTF': return json.loads(b)

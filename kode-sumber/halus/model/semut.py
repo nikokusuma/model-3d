@@ -6,7 +6,7 @@ Klip: Diam, Jalan (gaya tripod: tiga kaki melangkah bergantian), Meraba (kaki de
 python3 semut.py <folder_keluaran>"""
 import sys, os
 HERE = os.path.dirname(os.path.abspath(__file__))
-for _p in (os.path.join(HERE, '..'), '/home/claude/thb/3Dmodel/kode-sumber/halus'):
+for _p in (os.path.join(HERE, '..'), '/home/claude/model-3d/kode-sumber/halus'):
     if _p not in sys.path: sys.path.insert(0, _p)
 import numpy as np
 from halus import *

@@ -1,6 +1,6 @@
 # Alat pembuat model 3D "nyata" v3.0
 
-Alat ini membuat model 3D yang menyerupai aslinya: tubuh manusia anatomi dengan jari beruas, hewan dengan rangka lengkap, dan benda keras berbahan nyata. Semua dibuat dari kode, langsung bersama rangka dan animasinya. Hasilnya satu berkas GLB biasa tanpa ekstensi wajib, jadi bisa dibuka di halaman web, PowerPoint, dan penampil 3D lain. Sebelum disimpan ke `3Dmodel/models/`, berkas itu dikecilkan dengan `../ringkas/ringkas.mjs` (lihat `../ringkas/BACA_RINGKAS.md`); tombol **Unduh model** di halaman koleksi tetap memberi GLB biasa.
+Alat ini membuat model 3D yang menyerupai aslinya: tubuh manusia anatomi dengan jari beruas, hewan dengan rangka lengkap, dan benda keras berbahan nyata. Semua dibuat dari kode, langsung bersama rangka dan animasinya. Hasilnya satu berkas GLB biasa tanpa ekstensi wajib, jadi bisa dibuka di halaman web, PowerPoint, dan penampil 3D lain. Sebelum disimpan ke `models/`, berkas itu dikecilkan dengan `../ringkas/ringkas.mjs` (lihat `../ringkas/BACA_RINGKAS.md`); tombol **Unduh model** di halaman koleksi tetap memberi GLB biasa.
 
 Standar ini menggantikan alat `../halus` (v2.0). Berkas `../halus/halus.py` dan `../halus/bentuk_putar.py` masih dipakai sebagai pustaka kecil di dalamnya, jadi jangan dihapus.
 

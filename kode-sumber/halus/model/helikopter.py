@@ -5,7 +5,7 @@ Klip: Diam (mesin menyala pelan, baling-baling berputar lambat), Terbang (melaya
 Lepas Landas (baling-baling memutar cepat, naik, melayang, lalu mendarat kembali ke pose Diam).
 Jalankan: python3 helikopter.py [folder]"""
 import sys, os, numpy as np
-sys.path.insert(0, '/home/claude/thb/3Dmodel/kode-sumber/halus')
+sys.path.insert(0, '/home/claude/model-3d/kode-sumber/halus')
 from halus import *
 
 BAHAN = {'badan': mat('#e2553a', .42), 'garis': mat('#fff1d0', .5), 'kaca': mat('#2d4f68', .12, .15),

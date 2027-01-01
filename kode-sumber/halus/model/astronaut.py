@@ -6,7 +6,7 @@ Klip: Diam, Jalan, Menunjuk Bintang (tangan kanan menunjuk ke atas, kepala mendo
 python3 astronaut.py <folder_keluaran>"""
 import sys, os
 _d = os.path.dirname(os.path.abspath(__file__))
-for _p in ('/home/claude/thb/3Dmodel/kode-sumber/halus', os.path.join(_d, '..')):
+for _p in ('/home/claude/model-3d/kode-sumber/halus', os.path.join(_d, '..')):
     sys.path.insert(0, _p)
 from orang_umum import *
 

@@ -5,7 +5,7 @@ Tulang: 18 tulang standar. Klip: Diam, Jalan, Menata Buku (meraih rak tinggi sam
 python3 pustakawan.py <folder_keluaran>"""
 import sys, os
 _d = os.path.dirname(os.path.abspath(__file__))
-for _p in (os.path.join(_d, '..'), '/home/claude/thb/3Dmodel/kode-sumber/halus'):
+for _p in (os.path.join(_d, '..'), '/home/claude/model-3d/kode-sumber/halus'):
     if _p not in sys.path: sys.path.insert(0, _p)
 from orang_umum import *
 

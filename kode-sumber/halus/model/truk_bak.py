@@ -7,7 +7,7 @@ Klip: Diam (mesin menyala pelan), Melaju (roda berputar, bodi berguncang), Membo
 python3 truk_bak.py <folder_keluaran>"""
 import sys, os
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..'))
-sys.path.insert(0, '/home/claude/thb/3Dmodel/kode-sumber/halus')
+sys.path.insert(0, '/home/claude/model-3d/kode-sumber/halus')
 import numpy as np
 from halus import *
 import fast_simplification as _fs
