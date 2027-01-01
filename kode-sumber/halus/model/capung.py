@@ -7,8 +7,8 @@ melayang naik-turun), Lepas Landas (sayap mulai mengepak, naik melayang, lalu me
 Memakai SayapDatar dari kupu_kupu.py (lembar sayap datar dengan batas cat rapi).
 python3 capung.py <folder_keluaran>"""
 import sys, os
-sys.path.insert(0, '/home/claude/thb/3Dmodel/kode-sumber/halus')
-sys.path.insert(0, '/home/claude/thb/3Dmodel/kode-sumber/halus/model')
+sys.path.insert(0, '/home/claude/model-3d/kode-sumber/halus')
+sys.path.insert(0, '/home/claude/model-3d/kode-sumber/halus/model')
 import numpy as np
 from halus import *
 from kupu_kupu import SayapDatar, kurva, halus_kecil, garis2

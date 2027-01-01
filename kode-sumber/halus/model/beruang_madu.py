@@ -7,7 +7,7 @@ Klip: Diam, Jalan, Mengendus (kepala turun, hidung bergoyang mengendus tanah, la
 python3 beruang_madu.py <folder_keluaran>"""
 import sys, os
 HERE = os.path.dirname(os.path.abspath(__file__))
-for _p in (os.path.join(HERE, '..'), '/home/claude/thb/3Dmodel/kode-sumber/halus'):
+for _p in (os.path.join(HERE, '..'), '/home/claude/model-3d/kode-sumber/halus'):
     if os.path.isdir(_p) and _p not in sys.path: sys.path.insert(0, _p)
 import numpy as np
 from halus import *

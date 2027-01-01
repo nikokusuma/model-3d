@@ -7,7 +7,7 @@ Tulang: 18 tulang standar + kain. Klip: Diam, Jalan, Membatik (canting menggamba
 python3 pembatik.py <folder_keluaran>"""
 import sys, os
 _d = os.path.dirname(os.path.abspath(__file__))
-for _p in ('/home/claude/thb/3Dmodel/kode-sumber/halus', os.path.join(_d, '..')):
+for _p in ('/home/claude/model-3d/kode-sumber/halus', os.path.join(_d, '..')):
     sys.path.insert(0, _p)
 from scipy import sparse
 from scipy.optimize import least_squares

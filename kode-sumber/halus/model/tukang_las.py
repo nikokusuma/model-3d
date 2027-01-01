@@ -7,7 +7,7 @@ Tulang: 18 tulang standar + topeng, busur, percik1..8, kabel1..10. Klip: Diam, J
 python3 tukang_las.py <folder_keluaran>"""
 import sys, os
 _d = os.path.dirname(os.path.abspath(__file__))
-for _p in (os.environ.get('HALUS', '/home/claude/thb/3Dmodel/kode-sumber/halus'), os.path.join(_d, '..')):
+for _p in (os.environ.get('HALUS', '/home/claude/model-3d/kode-sumber/halus'), os.path.join(_d, '..')):
     sys.path.insert(0, _p)
 from scipy import sparse
 from scipy.sparse.csgraph import connected_components

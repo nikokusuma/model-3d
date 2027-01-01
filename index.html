@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<meta name="app-version" content="1.9.0">
+<meta name="app-version" content="1.10.0">
 <title>Model 3D — Pratinjau</title>
 <style>
 *{box-sizing:border-box}body{margin:0;font-family:system-ui,sans-serif;background:#10151c;color:#e8edf3;display:flex;height:100vh;height:100dvh;overflow:hidden}
@@ -41,7 +41,7 @@
 </head>
 <body>
 <div id="side">
-  <h1>Koleksi Model 3D <small style="font-weight:400;opacity:.6;font-size:11px">v1.9.0</small></h1>
+  <h1>Koleksi Model 3D <small style="font-weight:400;opacity:.6;font-size:11px">v1.10.0</small></h1>
   <input id="cari" placeholder="Cari model…">
   <div id="kat"></div>
   <div id="daftar"></div>
@@ -143,7 +143,7 @@ function panelAnim(clips){
   lt.querySelector('input').checked=tampilTulang;
   el.appendChild(lt);
 }
-// unduhan (v1.9.0): berkas di situs disimpan ringkas; di sini dibuka dulu menjadi GLB biasa supaya bisa dipakai di PowerPoint dan Blender
+// unduhan (v1.10.0): berkas di situs disimpan ringkas; di sini dibuka dulu menjadi GLB biasa supaya bisa dipakai di PowerPoint dan Blender
 function unduh(alamat,teks){
   const b=document.createElement('button');b.textContent=teks;
   b.onclick=async()=>{b.disabled=true;b.textContent='Menyiapkan…';const a=document.createElement('a');a.download=alamat.split('/').pop();

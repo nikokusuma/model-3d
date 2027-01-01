@@ -8,7 +8,7 @@ Klip: Diam (menyapu langit pelan), Mengamati (putar + angkat tabung lalu fokus),
 python3 teleskop.py <folder_keluaran>"""
 import sys, os
 _d = os.path.dirname(os.path.abspath(__file__))
-for _p in (os.path.join(_d, '..'), '/home/claude/thb/3Dmodel/kode-sumber/halus'):
+for _p in (os.path.join(_d, '..'), '/home/claude/model-3d/kode-sumber/halus'):
     if os.path.isdir(_p): sys.path.insert(0, _p)
 import numpy as np
 from halus import *

@@ -7,7 +7,7 @@ Klip: Diam (mengapung pelan), Berenang (gelombang badan dan kibasan ekor), Menye
 python3 paus.py <folder_keluaran>"""
 import sys, os
 HERE = os.path.dirname(os.path.abspath(__file__))
-for _p in (HERE, os.path.join(HERE, '..'), '/home/claude/thb/3Dmodel/kode-sumber/halus', '/home/claude/thb/3Dmodel/kode-sumber/halus/model'):
+for _p in (HERE, os.path.join(HERE, '..'), '/home/claude/model-3d/kode-sumber/halus', '/home/claude/model-3d/kode-sumber/halus/model'):
     if _p not in sys.path: sys.path.insert(0, _p)
 import numpy as np
 from halus import *

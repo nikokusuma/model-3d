@@ -5,7 +5,7 @@ Klip: Diam (bernapas, telinga dan ekor bergerak), Jalan, Makan Daun (leher terul
 Waspada (kepala terangkat, telinga menghadap ke depan, menoleh pelan).
 python3 rusa.py <folder_keluaran>"""
 import sys, os
-sys.path.insert(0, '/home/claude/thb/3Dmodel/kode-sumber/halus')
+sys.path.insert(0, '/home/claude/model-3d/kode-sumber/halus')
 import numpy as np
 from scipy.interpolate import CubicSpline
 from scipy.spatial import cKDTree

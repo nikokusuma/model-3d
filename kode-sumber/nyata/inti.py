@@ -10,7 +10,7 @@ Konvensi: Y atas, menghadap +Z, 1 satuan = 1 m, berdiri di y = 0, kanan = -X, ki
 import json, struct, io, os, sys
 import numpy as np
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'halus'))
-sys.path.insert(0, '/home/claude/thb/3Dmodel/kode-sumber/halus')
+sys.path.insert(0, '/home/claude/model-3d/kode-sumber/halus')
 from halus import (rotx, roty, rotz, E, O, Tm, AA, m2q, srgb, ss, gel, kunci, lembut_pos, amplop, smin, smax, sumbu)
 
 VERSI = '3.0'

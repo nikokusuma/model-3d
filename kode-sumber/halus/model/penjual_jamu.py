@@ -6,7 +6,7 @@ Tulang: 18 tulang standar + aliran (jamu yang mengalir) + isi (tinggi jamu di ge
 python3 penjual_jamu.py <folder_keluaran>"""
 import sys, os
 _d = os.path.dirname(os.path.abspath(__file__))
-for _p in (os.environ.get('HALUS', '/home/claude/thb/3Dmodel/kode-sumber/halus'), os.path.join(_d, '..')):
+for _p in (os.environ.get('HALUS', '/home/claude/model-3d/kode-sumber/halus'), os.path.join(_d, '..')):
     sys.path.insert(0, _p)
 from scipy import sparse
 from scipy.sparse.csgraph import connected_components

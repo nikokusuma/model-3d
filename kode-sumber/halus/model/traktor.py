@@ -7,11 +7,11 @@ Klip: Diam (mesin menyala pelan, asap mengepul), Melaju (roda berputar, setir da
 python3 traktor.py <folder_keluaran>"""
 import sys, os
 HERE = os.path.dirname(os.path.abspath(__file__))
-for _p in (os.path.join(HERE, '..'), '/home/claude/thb/3Dmodel/kode-sumber/halus'):
+for _p in (os.path.join(HERE, '..'), '/home/claude/model-3d/kode-sumber/halus'):
     if _p not in sys.path: sys.path.insert(0, _p)
 import numpy as np
 from halus import *
-for _p in (HERE, '/home/claude/thb/3Dmodel/kode-sumber/halus/model'):
+for _p in (HERE, '/home/claude/model-3d/kode-sumber/halus/model'):
     if _p not in sys.path: sys.path.insert(0, _p)
 import truk_bak
 from truk_bak import ModelTruk, jendela   # pemecahan tepi segitiga di sekitar batas cat (tetap di model/)

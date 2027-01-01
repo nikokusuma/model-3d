@@ -6,7 +6,7 @@ Tulang: 18 tulang standar. Klip: Diam (siaga memegang raket), Jalan, Smes (mundu
 python3 atlet_bulu_tangkis.py <folder_keluaran>"""
 import sys, os
 _d = os.path.dirname(os.path.abspath(__file__))
-for _p in (os.path.join(_d, '..'), '/home/claude/thb/3Dmodel/kode-sumber/halus'):
+for _p in (os.path.join(_d, '..'), '/home/claude/model-3d/kode-sumber/halus'):
     if _p not in sys.path: sys.path.insert(0, _p)
 from orang_umum import *
 
