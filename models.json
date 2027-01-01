@@ -1,5 +1,5 @@
 {
- "versi": "1.42.1",
+ "versi": "1.42.2",
  "model": [
   {
    "id": "prahara",
@@ -3932,6 +3932,17 @@
    "tanggal": "2027-01-01",
    "catatan": "v1.0 (5 kostum) pendekar pedang langit, rancangan orisinal: rambut pendek cokelat abu berlapis seperti bulu dengan jambul, mata biru langit, kerah dan pelindung bahu dari bulu, jubah ekor burung, atasan silang putih, hakama panjang bergradasi langit bermotif awan, pedang tipis bergagang sayap; gaya anime bergaris tepi, 63 tulang, kedip dan mulut; 13 klip: Diam, Jalan, Lari, Lompat, Melambai, Bicara, Kena, Cabut_Pedang, Siaga_Pedang, Tebas, Kawanan_Branjangan, Menembus_Awan, Sarungkan. Kawanan_Branjangan = dua tebasan dan satu putaran yang melepas enam burung cahaya; Menembus_Awan = melesat naik menembus cincin awan, sayap cahaya membuka, lalu menukik menebas. Putar Cabut_Pedang sebelum Siaga_Pedang, Tebas, dan kedua jurus, lalu Sarungkan sebelum Diam; dibuat dengan skill model-3d-anime v1.7",
    "wajah": "mata anggun, muka khusus, alis tegas tipis, hidung kecil, mulut senyum, pola bintang, sorot jendela"
+  },
+  {
+   "id": "truk_pemadam",
+   "nama": "Truk Pemadam Kebakaran",
+   "kategori": "benda",
+   "grup": "Model harian",
+   "glb": "models/benda/truk_pemadam.glb",
+   "pratinjau": "models/benda/truk_pemadam.jpg",
+   "versi": "3.2",
+   "tanggal": "2027-01-02",
+   "catatan": "v3.2 nyata"
   }
  ]
 }
