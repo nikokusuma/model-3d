@@ -1,5 +1,5 @@
 {
- "versi": "1.42.6",
+ "versi": "1.43.0",
  "model": [
   {
    "id": "prahara",
@@ -3987,6 +3987,69 @@
    "versi": "3.2",
    "tanggal": "2027-01-02",
    "catatan": "v3.2 nyata"
+  },
+  {
+   "id": "rei_nol",
+   "nama": "Rei Nol",
+   "kategori": "karakter",
+   "grup": "Karakter",
+   "glb": "models/karakter/rei_nol.glb",
+   "glb_kostum": "models/karakter/rei_nol_kostum.glb",
+   "kostum": [
+    "Asli",
+    "Malam Kota Uap",
+    "Gurun Jam Pasir",
+    "Montir Bengkel Uap",
+    "Penerbang Balon Udara",
+    "Batik Roda Gigi"
+   ],
+   "pratinjau": "models/karakter/rei_nol.jpg",
+   "versi": "1.0",
+   "tanggal": "2027-01-02",
+   "catatan": "v1.0 (5 kostum) perakit mesin uap, dari gambar: jas panjang hijau berkelepak cokelat dan berlis emas, syal zaitun sobek, rompi kulit, sarung lengan mesin kuningan berlampu, sabuk bersilang berkantong, tabung, jam saku berayun, bot berlipat; wajah dan rambut rancangan sendiri (rambut arang berlapis dengan seuntai tembaga, mata biru baja); gaya anime bergaris tepi, 49 tulang, kedip dan mulut; 12 klip: Diam, Siaga, Jalan, Lompat, Pukul, Tendang, Melambai, Bicara, Kena, Lari, Tinju_Uap, Jam_Nol. Tinju_Uap = menerjang dan meninju, uap menyembur dan tiga roda gigi raksasa terdorong ke depan; Jam_Nol = jam cahaya raksasa terbuka di atas kepala, jarumnya berputar sampai nol, lalu empat jarum melesat ke sasaran; dibuat dengan skill model-3d-anime v1.8",
+   "wajah": "mata tegas, muka khusus, alis tegas, hidung tegas, mulut miring, pola kilat, sorot ganda"
+  },
+  {
+   "id": "kaiya",
+   "nama": "Kaiya",
+   "kategori": "karakter",
+   "grup": "Karakter",
+   "glb": "models/karakter/kaiya.glb",
+   "glb_kostum": "models/karakter/kaiya_kostum.glb",
+   "kostum": [
+    "Asli",
+    "Fajar Karang",
+    "Patroli Kutub",
+    "Jas Hujan Pelabuhan",
+    "Pelaut Malam",
+    "Batik Mega Laut"
+   ],
+   "pratinjau": "models/karakter/kaiya.jpg",
+   "versi": "1.0",
+   "tanggal": "2027-01-02",
+   "catatan": "v1.0 (5 kostum) penjaga pantai siber, dari gambar: rompi putih pendek berkerah tinggi, baju tempur nila bergaris toska, pelindung bahu, jubah setengah badan toska dengan tali silang dan radio, pelat punggung, pelindung lengan putih berlayar, sabuk taktis, sarung paha, pelat lutut, bot bertali; rambut bob miring biru laut ke ungu dengan kepang di pelipis kiri dan mikrofon rahang; gaya anime bergaris tepi, 56 tulang, kedip dan mulut; 12 klip: Diam, Siaga, Jalan, Lompat, Pukul, Tendang, Melambai, Bicara, Kena, Lari, Kawanan_Drone, Ombak_Malam. Kawanan_Drone = menyentuh mikrofon, tiga drone lepas dari punggung, mengepung sasaran dengan sinar yang bertemu di tengah; Ombak_Malam = lapis-lapis laut malam naik dari kaki, lalu ombak besar bergulung dan pecah di depan; dibuat dengan skill model-3d-anime v1.8",
+   "wajah": "mata tajam, muka khusus, alis tegas, hidung mancung, mulut datar, pola cincin, sorot ganda, garis tanda di pipi kiri"
+  },
+  {
+   "id": "saburo",
+   "nama": "Saburo",
+   "kategori": "karakter",
+   "grup": "Karakter",
+   "glb": "models/karakter/saburo.glb",
+   "glb_kostum": "models/karakter/saburo_kostum.glb",
+   "kostum": [
+    "Asli",
+    "Gunung Salju",
+    "Malam Maple",
+    "Yukata Ombak",
+    "Silat Hutan Pinus",
+    "Batik Daun Gunung"
+   ],
+   "pratinjau": "models/karakter/saburo.jpg",
+   "versi": "1.0",
+   "tanggal": "2027-01-02",
+   "catatan": "v1.0 (5 kostum) pendekar pengelana berkatana, dari gambar: haori tambalan hijau-jingga bermotif ombak dengan lambang gunung kecil, syal biru bermotif, seragam gelap berkancing emas, sabuk putih berkantong, celana gembung, pembalut kaki bertali silang, tabi dan sandal, katana berpelindung bintang; wajah dan rambut rancangan sendiri (rambut pirang pasir belah tengah dengan ekor rendah bertali biru, mata ungu kelabu); gaya anime bergaris tepi, 56 tulang, kedip dan mulut; 13 klip: Diam, Jalan, Lari, Lompat, Melambai, Bicara, Kena, Cabut_Pedang, Siaga_Pedang, Tebas, Daun_Gugur, Seribu_Tambal, Sarungkan. Daun_Gugur = daun maple berputar, tebasan kilat dari sarung, daun jatuh saat pedang masuk sarung; Seribu_Tambal = tambalan kain mengorbit, terjahit menjadi perisai besar, dibelah tebasan, lalu melesat ke sasaran. Putar Cabut_Pedang sebelum Siaga_Pedang, Tebas, dan Seribu_Tambal, lalu Sarungkan sebelum Diam; Daun_Gugur dimulai dan berakhir dengan pedang di sarung; dibuat dengan skill model-3d-anime v1.8",
+   "wajah": "mata lebar, muka khusus, alis lurus tebal, hidung mancung, mulut senyum, pola kelopak, sorot lonjong, tahi lalat di bawah mata kiri"
   }
  ]
 }
